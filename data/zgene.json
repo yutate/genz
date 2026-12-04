@@ -1,6 +1,455 @@
 [
   {
     "type": "weekly",
+    "id": "2026-11-30_2026-12-04",
+    "title": "2026年第49週（11/30-12/4）Z世代・若年層 週次考察",
+    "period": {
+      "start": "2026-11-30",
+      "end": "2026-12-04"
+    },
+    "articles": [
+      {
+        "title": "AIに仕事を奪われる不安、試験ではAI不正…韓国の若者を追い込む競争社会 [韓国記者コラム]（KOREA WAVE）",
+        "url": "https://news.yahoo.co.jp/articles/23ce0bde7fa20b80973611637b9e3da7737f6fef",
+        "status": "unread"
+      },
+      {
+        "title": "「もう研究に意味はないのか」…AIが未解決問題を次々突破、数学の若手研究者たちが抱く絶望とリーダー層への怒り（BUSINESS INSIDER JAPAN）",
+        "url": "https://news.yahoo.co.jp/articles/166b0cb80cb4feb544166156c49cfd29d1214c3d",
+        "status": "unread"
+      },
+      {
+        "title": "「Z世代」って、ひとくくりにできる？ Z世代クリエイターのMON7Aと都が語る、等身大の広告観（AdverTimes.）",
+        "url": "https://www.advertimes.com/20261127/article565487/",
+        "status": "unread"
+      },
+      {
+        "title": "5 Black Friday Truths About Gen Z Shoppers and the Mall（ADWEEK）",
+        "url": "https://www.adweek.com/brand-marketing/5-black-friday-truths-about-gen-z-shoppers-and-the-mall/",
+        "status": "unread"
+      },
+      {
+        "title": "20代の週末はクラブじゃなくて「朝ラン×コーヒーレイブ」。お酒なしで広がる交流（Business Insider Japan）",
+        "url": "https://www.businessinsider.jp/article/2611-running-coffee-rave-20s/",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代の半数が「返品前提」でネット購入──なぜ環境意識と消費行動が矛盾して見えるのか（AMP）",
+        "url": "https://news.yahoo.co.jp/articles/986274183187fbddc45dffc551b18f57f456dd62",
+        "status": "unread"
+      },
+      {
+        "title": "【漫画】Z世代は資産形成が当たり前? NISAの運用結果を見せてもらったら驚いた（au Webポータル）",
+        "url": "https://article.auone.jp/bea4382a-97c9-4741-a5a6-06fe7b5c4c36",
+        "status": "unread"
+      },
+      {
+        "title": "アドベントカレンダーが米国で人気拡大、Z世代の「小さなご褒美」に（フロントロウ）",
+        "url": "https://front-row.jp/_ct/137049/",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代のお金の使い方：物価高で節約したいもの・減らしたくない支出を調査（Web担）",
+        "url": "https://webtan.impress.co.jp/n/2026/11/30/53675",
+        "status": "unread"
+      },
+      {
+        "title": "毎日ゲームをするZ世代の半数以上がゲーム選びにAIを活用か（@DIME）",
+        "url": "https://dime.jp/genre/2175657/",
+        "status": "unread"
+      },
+      {
+        "title": "若者が熱狂するお金をかけない自己表現　2026年SNSトレンドの正体（Forbes JAPAN）",
+        "url": "https://forbesjapan.com/articles/detail/108885",
+        "status": "unread"
+      },
+      {
+        "title": "流行語大賞ノミネート【ドパガキ】と対極の存在「セロガキ」とは？",
+        "url": "https://lasisa.net/post/172260",
+        "status": "ok"
+      },
+      {
+        "title": "選択肢は増えたのに、望む人生を選べない？「世界人口白書」が明かす若者の現実",
+        "url": "https://www.wwdjapan.com/articles/2560471",
+        "status": "ok"
+      },
+      {
+        "title": "転職する若者の口コミから見えた「意外な結果」 選ばれる企業の秘訣",
+        "url": "https://www.asahi.com/articles/ASVCY75X4VCYOXIE009M.html",
+        "status": "ok"
+      },
+      {
+        "title": "「若者に流行っている」という報道に違和感を感じたことある？ 令和の高校生386人に聞いた",
+        "url": "https://news.infoseek.co.jp/topics/maidonanews_17056328/",
+        "status": "ok"
+      },
+      {
+        "title": "10代、20代はAI利用による「深い思考力の低下」「決断力の低下」に危機感 博報堂DYHD「AIと暮らす未来の生活調査2026」",
+        "url": "https://www.advertimes.com/20261130/article565899/",
+        "status": "ok"
+      },
+      {
+        "title": "20代はシニアより不調？「現代型不調」を放置してしまうセルフケアキャンセルの悪循環",
+        "url": "https://www.advertimes.com/20261127/article565570/",
+        "status": "ok"
+      },
+      {
+        "title": "Z世代社会人の約7割が親から援助 「半自立」は甘えなのか？ 問われるのは若者か、社会か",
+        "url": "https://news.yahoo.co.jp/articles/a44ba2896022c53532810d025d1991831015410e",
+        "status": "ok"
+      },
+      {
+        "title": "アンブロがグローバルサイトを刷新、Z世代およびアルファ世代をターゲットに",
+        "url": "https://fashionunited.jp/news/business/anburogagurobarusaitowoshua-xin-zshi-dai-oyobiaruhuashi-dai-wotagetutoni/20261130583133",
+        "status": "ok"
+      },
+      {
+        "title": "若者を語ることは自分たちを問い直すこと〜「Z世代論」を超えて〜",
+        "url": "https://rc.persol-group.co.jp/thinktank/thinktank-column/i-202612010005/",
+        "status": "ok"
+      },
+      {
+        "title": "デジタルネイティブの若者が「アナログ的な行動」に惹かれる理由をテーマに調査",
+        "url": "https://news.infoseek.co.jp/article/prtimes_000001487_000013943/",
+        "status": "ok"
+      },
+      {
+        "title": "若者言葉や外来語が増える日本語を守りたいと話すイギリス出身の男性と、新しい表現も楽しみたい仲間たちの議論",
+        "url": "https://news.yahoo.co.jp/articles/22174f9cc8d91722b4ef53ae9f40e0cb4ae5e587",
+        "status": "ok"
+      },
+      {
+        "title": "推し活をやめた理由、物価高が「熱が冷めた」に迫る【Sasuke Financial Lab調査】",
+        "url": "https://manamina.valuesccg.com/articles/5455",
+        "status": "ok"
+      },
+      {
+        "title": "NISAが3000万口座を突破 「若年層」による再加速と今後",
+        "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3116706",
+        "status": "ok"
+      },
+      {
+        "title": "CDは「聴くだけ」のものではなくなった？ 「推し活」が変えたCDの新たな価値",
+        "url": "https://www.sanspo.com/article/20261130-VJDCK6Z65JOIXMMM3YYIFSR7QE/",
+        "status": "ok"
+      },
+      {
+        "title": "2026年の新語・流行語大賞は「りくりゅう」 AIが暴走し、SNSに翻弄される世界でリアルな絆",
+        "url": "https://www.nippon.com/ja/articles/-/58179",
+        "status": "ok"
+      },
+      {
+        "title": "Z世代と60代は、なぜ似ている？「SBNR」と「令和シニア」から考える新たな消費者像",
+        "url": "https://www.advertimes.com/20261201/article565212/",
+        "status": "ok"
+      },
+      {
+        "title": "韓国のZ世代、限定グッズのためなら平均3.4時間のフライトも…旅先でも運動習慣を重視",
+        "url": "https://www.afpbb.com/articles/koreanews/3665151",
+        "status": "ok"
+      },
+      {
+        "title": "Z世代1.1万人のトレンドランキング2026！ ドパガキ・メロジョイ・モナキが大賞【Simeji調べ】",
+        "url": "https://webtan.impress.co.jp/n/2026/12/01/53682",
+        "status": "ok"
+      },
+      {
+        "title": "ポッドキャストは大人だけのものじゃない？10代の利用率62%、人気番組に見る「声」の力",
+        "url": "https://news.yahoo.co.jp/expert/articles/6e34eb3c9867f10dae832d2d5f10a663f36264b5",
+        "status": "ok"
+      },
+      {
+        "title": "好きな業界ではなく「お金が動いている業界」を選んだ。19歳の起業家が月に約1890万円を売り上げるまで",
+        "url": "https://www.businessinsider.jp/article/2611-gen-z-entrepreneur-didnt-follow-traditional-career-advice/",
+        "status": "ok"
+      },
+      {
+        "title": "「界隈別トレンドランキング2026」を発表！若者に共通する4つの傾向／ウィゴー調査",
+        "url": "https://markezine.jp/news/detail/78199",
+        "status": "ok"
+      },
+      {
+        "title": "方言研究から浮かび上がる若者言葉の変化 自分自身が持っている日本語の豊かさに気づいて",
+        "url": "https://topics.smt.docomo.ne.jp/article/sankei/life/sankei-_life_literature_6NDDDDG2O5J5PM5KABDJOIH2DU",
+        "status": "ok"
+      },
+      {
+        "title": "令和の若者の7割以上がプロスポーツの「スタジアムDJ」の必要性を感じていることが判明",
+        "url": "https://prtimes.jp/main/html/rd/p/000000285.000162122.html",
+        "status": "ok"
+      },
+      {
+        "title": "Z世代の国内旅行離れを食い止める。SNSでもキャンペーンでもない「切り札となるマーケティング」",
+        "url": "https://www.businessinsider.jp/article/2611-z-generation-domestic-travel-marketing/",
+        "status": "ok"
+      },
+      {
+        "title": "ゲームを「共通言語」に世界へ、セガのR30のホープ",
+        "url": "https://www.advertimes.com/20261201/article565999/",
+        "status": "ok"
+      },
+      {
+        "title": "「大人がつくった自由」は、本当に子どもの自由なのか。新渡戸文化小学校とHILLOCK初等部が問い直す「教育の当たり前」",
+        "url": "https://newspicks.com/news/18029693/body/",
+        "status": "ok"
+      },
+      {
+        "title": "文科省が示すAX時代の人材育成改革とは、高校の文理見直しから大学統廃合とリスキリングまで",
+        "url": "https://newspicks.com/news/18021470/body/",
+        "status": "ok"
+      },
+      {
+        "title": "AIは本当に「若手の成長機会」を奪ったのか？ MIXI・CAIOが説く「下積み消失時代」の学び方",
+        "url": "https://article.yahoo.co.jp/detail/f5dcfeb864674de22b096adb42760363321fcdaa",
+        "status": "ok"
+      },
+      {
+        "title": "AIで消えるのは「クビ」より「新人の席」だと思う",
+        "url": "https://note.com/masanarisaito/n/ndc321486bee8",
+        "status": "ok"
+      },
+      {
+        "title": "「推し履歴書分析」ツールで作成した推し履歴書が続々投稿、ユーザーは「すごい」「面白い」と歓喜",
+        "url": "https://search.yahoo.co.jp/realtime/search/matome/b4ba40ccb5b04ca5b374f3f6bb2fd2b7-1796244900",
+        "status": "ok"
+      },
+      {
+        "title": "2026年下半期トレンド発表 ドパガキやナポレオンジャケットがαZ世代を席巻",
+        "url": "https://forbesjapan.com/articles/detail/109016",
+        "status": "ok"
+      },
+      {
+        "title": "マイケル・バーリが26歳の若者に伝えたい「人生の10の教訓」",
+        "url": "https://www.businessinsider.jp/article/2611-michael-burry-life-lessons/",
+        "status": "ok"
+      },
+      {
+        "title": "AI活用の壁は「選択」にあり 20代マーケ・クリエイティブ担当者の77.3%が苦手意識",
+        "url": "https://www.advertimes.com/20261127/article565359/",
+        "status": "ok"
+      },
+      {
+        "title": "「りくりゅう」が流行語大賞はおかしい→検索データが突き付けた真実、やはり今年の顔だった Yahoo!検索大賞でも堂々の1位",
+        "url": "https://www.advertimes.com/20261203/article566359/2/",
+        "status": "ok"
+      },
+      {
+        "title": "INFOBAR ZERO登場に歓喜、「スマホを手放せる日」が待ち遠しいZ世代記者",
+        "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00138/112902156/",
+        "status": "ok"
+      },
+      {
+        "title": "Z世代が物価高でも削らない支出 男女で分かれるメリハリ消費の現実",
+        "url": "https://forbesjapan.com/articles/detail/108734",
+        "status": "ok"
+      },
+      {
+        "title": "なぜ成績トップなのに「ブラック企業」を選ぶのか…「過酷な不動産営業」に殺到する学生の心理",
+        "url": "https://president.jp/articles/-/122869",
+        "status": "ok"
+      },
+      {
+        "title": "外国ルーツの若者が、地域社会の未来をつくる担い手へ。「KOE」ブートキャンプを開催",
+        "url": "https://gakumado.mynavi.jp/gmd/articles/93467",
+        "status": "ok"
+      },
+      {
+        "title": "SNSで見つけた商品、買う前にどうやって本物か確かめる？ 買い物時の不安や確認行動のポイント",
+        "url": "https://dxmagazine.jp/news/2666ko160-4/",
+        "status": "ok"
+      },
+      {
+        "title": "今年の顔を選ぶ「Yahoo!検索大賞2026」発表、大賞は「りくりゅう」",
+        "url": "https://edu.watch.impress.co.jp/docs/news/2161409.html",
+        "status": "ok"
+      },
+      {
+        "title": "「Simeji presents Z世代トレンドアワード2026」初の二部制で開催！藤岡弘、・藤岡舞衣・モナキら豪華ゲストが集結！",
+        "url": "https://prtimes.jp/main/html/rd/p/000000997.000006410.html",
+        "status": "ok"
+      },
+      {
+        "title": "【SNSユーザーを5つの特化層に分類】最も多かったのは「クローズド環境特化層」",
+        "url": "https://www.sankei.com/pressrelease/prtimes/3BH4ORTQINPZTIM3WB5KLNKAPY/",
+        "status": "ok"
+      },
+      {
+        "title": "求人ボックス「2026年 求人検索キーワードランキング」発表 Z世代の1位は「フルリモート」",
+        "url": "https://news.livedoor.com/article/detail/32967364/",
+        "status": "ok"
+      },
+      {
+        "title": "Z世代・Y世代・X世代の理想のSNSとは？SNSユーザーを5つの特化層に分類",
+        "url": "https://news.infoseek.co.jp/article/prtimes_000000712_000018991/",
+        "status": "ok"
+      },
+      {
+        "title": "イギリスではZ世代に空前の読書ブーム到来？約4割が「1年前より本を読んでいる」と回答",
+        "url": "https://www.chiba-tv.com/plus/detail/2026122288863",
+        "status": "ok"
+      },
+      {
+        "title": "Z世代が選ぶ下半期の流行グルメ、上海もちとゴンチャが同率首位",
+        "url": "https://www.commercepick.com/archives/108503",
+        "status": "ok"
+      },
+      {
+        "title": "若者リアルラボ、「10代から20代が選ぶ2026年下半期トレンドランキング」を発表",
+        "url": "https://prtimes.jp/main/html/rd/p/000000006.000186598.html",
+        "status": "ok"
+      },
+      {
+        "title": "広告のないファッションメディア「ぼくのおじさん」がなぜ若者を引きつけるのか",
+        "url": "https://www.fashionsnap.com/article/mononcle-yamashita/",
+        "status": "ok"
+      },
+      {
+        "title": "中高年が気を遣うほど若者はゾッとする…LINEでつい使ってしまう「おじさん構文」で定番の「カタカナ語尾」",
+        "url": "https://news.yahoo.co.jp/articles/2075b02f9cbea5f1d6d9c9507e8896377431fb6f",
+        "status": "ok"
+      },
+      {
+        "title": "平成を体験していないのに、なぜ懐かしい？若者の間で定着する「平成リバイバル」と「フリース」への再評価",
+        "url": "https://news.yahoo.co.jp/articles/5a33e0622b29a6f1b13e4b4d5f1680e03b8944ba",
+        "status": "ok"
+      },
+      {
+        "title": "若者たちがハマる韓国発のSNS「Setlog」。「つながりすぎて疲れた」大学生に人気の理由",
+        "url": "https://www.businessinsider.jp/article/2611-setlog-sns-youth-connection/",
+        "status": "ok"
+      },
+      {
+        "title": "AI時代に生き残るのは「高コストなシニア社員」か、それとも「デジタルネイティブな新卒社員」か",
+        "url": "https://news.yahoo.co.jp/articles/1daba7bfaa8d374bbaca476d9e68b97127863cab",
+        "status": "ok"
+      },
+      {
+        "title": "College Students Taught Themselves How to Use AI. Universities Are Still Catching Up.",
+        "url": "https://www.wired.com/sponsored/story/college-students-taught-themselves-how-to-use-ai-universities-are-still-catching-up/",
+        "status": "ok"
+      },
+      {
+        "title": "本に「効果」や「意味」を求めていませんか？──タイパ重視の学生記者が気付かされた、トップクリエイターたちの「役に立たない読書」",
+        "url": "https://www.advertimes.com/20261204/article566203",
+        "status": "ok"
+      },
+      {
+        "title": "Z世代に浸透「Y2K」ファッションとは なぜ20年ぶりに復活したのか",
+        "url": "https://xtrend.nikkei.com/atcl/contents/18/00908/00001/",
+        "status": "ok"
+      }
+    ],
+    "article_count": 66,
+    "essay": {
+      "title": "「りくりゅう」が年間大賞になった週──リアルな絆とアナログ回帰が2026年を総括する",
+      "summary": "2026年12月第1週は、流行語大賞「りくりゅう」とZ世代トレンド大賞「ドパガキ」という二つの年間大賞が重なった週だった。AIが暴走しSNSに翻弄される世界で「リアルな絆」（りくりゅう）が選ばれたことは、先週の「ちいかわによる静かな抵抗」と共鳴する。博報堂調査でZ世代の10・20代がAI利用による思考力・決断力の低下に「危機感」を持つと回答し、令和の高校生の多数が「若者流行の報道に違和感」を表明した。Z世代を語ることは「自分たちを問い直すこと」というパーソル総研の問題提起が、この週の空気をよく表している。",
+      "period_definition": "二つの年間大賞（りくりゅう・ドパガキ）が重なり、Z世代自身がAIと「若者論」の両方に違和感を表明した週。",
+      "keywords": [
+        "りくりゅう",
+        "ドパガキ年間大賞",
+        "AIによる思考力低下への危機感",
+        "セロガキ",
+        "平成リバイバル",
+        "Setlog",
+        "クローズド環境特化層",
+        "下積み消失",
+        "役に立たない読書",
+        "Z世代論を超えて"
+      ],
+      "sections": [
+        {
+          "heading": "「りくりゅう」が年間大賞になった意味──AIの年にリアルな絆が選ばれた逆説",
+          "body": "2026年流行語大賞「りくりゅう」は、フィギュアスケートペアの三浦璃来・木原龍一を指す言葉だが、nippon.comの分析が指摘するように「AIが暴走し、SNSに翻弄される世界でリアルな絆」という文脈で選ばれた。同じ週にZ世代の年間大賞「ドパガキ」（ドーパミン過剰刺激への自嘲的言語化）が確定したことで、2026年の対比軸が明確になった。デジタル的過剰刺激への自覚（ドパガキ）とリアルな絆への渇望（りくりゅう）は矛盾しない。むしろ前者が後者を生んでいる。Z世代のアナログ回帰（グラニーホビー、日記界隈、読書ブーム、麻雀クラブ）という一連の動きは、この逆説の実践形態だ。"
+        },
+        {
+          "heading": "Z世代がAIの「副作用」に気づいた週──思考力・決断力への危機感",
+          "body": "博報堂DYHDの「AIと暮らす未来の生活調査2026」で、10・20代がAI利用による「深い思考力の低下」「決断力の低下」に危機感を持つと回答したことは重要な転換点だ。先週の「職場のAIに最も無関心なのはZ世代」と組み合わせると、Z世代のAIへの態度が「使わない」ではなく「使いながら副作用を自覚している」という複雑な位置にあることがわかる。MIXIのCAIOが語る「下積み消失時代の学び方」、WIREDが報じた「大学よりも先に自分でAIを学んだ学生」、「タイパより役に立たない読書」という逆張りも、この自覚から来るカウンター戦略と読める。"
+        },
+        {
+          "heading": "「若者論に違和感」を持つ若者──Z世代論の自己解体",
+          "body": "令和の高校生386人の多数が「若者に流行っている」という報道に違和感を感じると回答したことと、パーソル総研が「若者を語ることは自分たちを問い直すこと〜Z世代論を超えて〜」というコラムを発表したことが同週に並んだ。Z世代を外から定義しようとする言説に、Z世代自身が抵抗を示している。「セロガキ」という「ドパガキ」の対極概念の登場も同じ動きだ。ドーパミン型とセロトニン型という二項対立を設定することで、どちらでもない・どちらでもある自分を記述する余地が生まれる。型に回収されることへの抵抗は、語彙の増殖という形で現れている。"
+        },
+        {
+          "heading": "「クローズド環境特化層」の台頭──SNSの内部分化",
+          "body": "産経ニュースが発表したSNSユーザーの5分類で「クローズド環境特化層」が最多だったことは、SNS疲れの量的確認だ。「つながりすぎて疲れた大学生に人気」の韓国発SNS「Setlog」、「広告のないファッションメディア『ぼくのおじさん』がなぜ若者を引きつけるか」、ポッドキャストの10代利用率62%──これらはすべて「オープンで最適化されたSNS空間からの離脱」という共通の動きを指している。求人検索でZ世代1位が「フルリモート」であることも、物理的な接触を最小化して選べる場所・関係性を選ぶという同じ方向性だ。"
+        },
+        {
+          "heading": "「平成リバイバル」とY2K──体験していない時代への憧れの構造",
+          "body": "「平成を体験していないのになぜ懐かしい？」「Y2Kファッションがなぜ20年ぶりに復活したのか」という二つの記事は同じ問いを立てている。Z世代にとって平成やY2K（2000年代）は体験記憶ではなくアーカイブとして存在する。デジタルが徹底的に効率化した現在に対して、非効率で過剰でリアルだった時代を「対抗イメージ」として召喚している。CDが「聴くだけのものではなくなった」（物理メディアとしての価値回帰）、「INFOBAR ZERO（通話とSMSだけのデバイス）に歓喜するZ世代記者」も同系統だ。制約のある時代のアーキテクチャに憧れることで、現在の過剰刺激から距離を取ろうとしている。"
+        }
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "type": "monthly",
+    "id": "2026-11-01_2026-11-30",
+    "title": "2026年11月 Z世代・若年層 月次考察",
+    "period": {
+      "start": "2026-11-01",
+      "end": "2026-11-30"
+    },
+    "articles": [],
+    "article_count": 0,
+    "essay": {
+      "title": "「ドパ」から「セロ」へ——刺激を最大化する環境のなかで、回復の場を自分で選び直した月",
+      "summary": "11月のZ世代を一か月で圧縮すると、「刺激に引かれる自覚が言葉になり、回復の場を自分で探した月。ただし、その場づくりの設計は、まだ個人の努力に任されていた」。「ドパガキ」がZ世代のトレンド大賞に選ばれ、依存への自覚と回復への動きが同じ言葉のなかに入った。企業の37%が新人育成よりAIを優先し、Z世代の6割が孤独を実感し、友達多いのに本音で話せない20%という調査が重なった。AIとの距離の取り方が「信頼」「友達」「絞り込み」「距離を置く」に分かれ始め、一つの傾向にはならなかった月。",
+      "period_definition": "刺激が最大化されるなか、回復の場を自分で選び直す速度は設計に追いつくか——「Recovery Gap」が今月の問いだった月。",
+      "keywords": [
+        "Recovery Gap",
+        "ドパガキ年間大賞",
+        "刺激と回復",
+        "孤独とつながり",
+        "新人の席消失",
+        "AIとの距離",
+        "半自立",
+        "第三の居場所",
+        "判断力の育て方",
+        "Z世代論を超えて"
+      ],
+      "sections": [
+        {
+          "heading": "導入",
+          "body": "10月のZ世代・若手の読みは、「距離の取り方を自分で決める」ことから始まり、月末には「若手がどこで経験を積むのか」という構造の問題に変わった。11月は、その二つが一つの言葉に集まった月だった。「ドパガキ」が、Z世代のトレンド大賞に選ばれた。ショート動画やAIの刺激に引かれる自覚と、それでも自分で降りて、回復する場を探す動きが、同じ月の同じ紙面に並んだ。今月の問いは、Recovery Gap——刺激が最大化されるなか、回復の場を自分で選び直す速度は、設計に追いつくか。"
+        },
+        {
+          "heading": "今月の総括——三つの対句",
+          "body": "11月のZ世代を一言で表すなら、「刺激を選ぶ自由は広がったが、回復する場は、若者が自分で探していた月。ただし、その場づくりに、企業と社会の設計がまだ追いついていなかった」。この一か月で見えた境界線は、三つの対句に集約できる。Stimulation is not Satisfaction（刺激されることと、満たされることは違う）。Connection is not Belonging（つながっていることと、居場所があることは違う）。Using is not Learning（使えることと、身につくことは違う）。週次で追うと、11/2〜11/6は「タイパ」と実店舗、11/9〜11/13は「ドパガキ」と孤独、11/16〜11/20は新人の席と買い方、11/24〜11/30は流行語大賞と将来への距離感が前に出た。"
+        },
+        {
+          "heading": "横断考察①｜刺激と回復——「ドパ」と「セロ」を、自分で往復できるか",
+          "body": "刺激の量が増えるほど、若者は刺激に引かれる自覚を持ち、同時に、刺激から降りて回復する場を探していた。その往復を支える設計は、まだ個人の努力に任されていた。月初は「タイパは人類の大敵」という研究と「ドパガキ」の登場、月半ばはMetaのAI年齢推定拡大とこども家庭庁の保護者向け関わり方公表、月末は「ドパガキ」の年間大賞選定とデジタルデトックスの静かなブームが重なった。電通報は「酒離れが進む今、ドパ・チル・咀嚼という日常に分散する快楽」と整理し、日経クロストレンドは「若者消費はドパとセロを往復する」と分析した。一か月を通すと、「刺激に引かれる」ことへの自覚が流行語になり賞になったが、回復の場を整える主体は本人と保護者に置かれた記事が多く、プラットフォームと企業の設計の話は規制と対応の側から出た。【企業への示唆】刺激を増やす施策だけでなく、回復を支える接点を設計に入れる。夜間の通知、連続再生、利用時間の見える化、静かな体験への切り替えを機能として用意する。「ドパ」を売るか「セロ」を売るかの二択にしない。往復を支える側（休む、離れる、戻る）をブランドの価値として設計する。"
+        },
+        {
+          "heading": "横断考察②｜つながりと居場所——「つながりすぎ」のなかの孤独と、手を動かす場",
+          "body": "つながりの量は十分でも、本音で話せる相手がいないという孤独が出た。その受け皿として、手を動かす趣味や、リアルな場が広がった。月初はZ世代が「95分」かけて店舗に行くという実店舗需要、月半ばは「グラニーホビー」「ソロマキシング」「日記界隈」「孤独60%・本音で話せない20%」という孤独と受け皿の並走、月末はNY麻雀クラブ「第3の居場所」・AIを話し相手にするZ世代3割（WIRED）・米若年層の孤独感が60歳以上の2倍という調査が重なった。孤独の調査と、手を動かす場（編み物、日記、手芸、麻雀）が同じ月に並び、「つながっている」ことと「居場所がある」ことは別で、若者は後者をオフラインの小さな場に探していた。【企業への示唆】「つながり」を増やす機能より「居場所」を設計する。少人数・同じ目的・オフラインでの接点・いつでも静かに抜けられること、が条件になる。手を動かす過程（編む、書く、打つ）そのものに意味がある場面では、効率化や自動化で置き換えない。"
+        },
+        {
+          "heading": "横断考察③｜学びと最初の仕事——「新人の席」と「確かめる力」の入口が、AIで変わる",
+          "body": "AIが学校と職場の入口に入り、学ぶ過程と新人の席の両方が、禁止か活用かの二択では整理しきれなくなった。月初はGoogleの学校向けAI利用禁止（検索まで止まる副作用）、月半ばは「教員が見抜けないAI作文」「AI導入で新人を減らす企業は次世代リーダーを失う」「人材負債」、月後半は「新人を育てるよりAIを使ったほうがマシ」37%・カリフォルニア工科大で宿題を採点しない教授・「AIが奪う若者のスキル」、月末はForbes「AI時代に大学は判断力をどう育てるか」・東大教授のAI利用禁止論・スタンフォードの大学専攻再構築と続いた。学校では、AI利用の禁止が検索までを巻き込み、職場では、新人を育てる投資をAIが置き換え始めた。いずれも、使うか使わないかの線引きより、確かめる力と判断する経験をどこで積むかが論点になった。【企業への示唆】新人の育成をAIに置き換える判断の前に、置き換えで失うもの（経験の積み上げ、次世代のリーダー、確かめる力）を測る。採用と評価の基準に、AIの出力を確かめる力と、判断した理由を説明する力を入れる。"
+        },
+        {
+          "heading": "横断考察④｜買い方と使い方——AIは「絞り込み」、決め手は「レビュー・実店舗・推し」",
+          "body": "若年層は、AIを商品の絞り込みに使い、決め手は、レビュー、実店舗、推しに置いていた。削るのは食費、守るのは趣味だった。楽天の調査では、Z世代の生成AI利用は商品・サービスの検討・購入時に54%が活用し最多は候補の「絞り込み」。一方、楽天インサイトの調査では20代の約4割が「選ぶ楽しさが減った」と懸念。MERYのZ世代調査では節約したいのは食費・外食、減らしたくないのは趣味。「食事キャンセル・推し活優先」「Z世代の85%が年末に自分へのギフトを購入」「Z世代の半数が返品前提でネット購入」と、消費行動の具体が出そろった月だった。AIは選ぶの全部ではなく、候補を絞る段階に使われ、最後に決める理由はレビュー・実店舗・推し・体験に残った。【企業への示唆】AIが候補を絞る段階で、自社の商品情報が正しく読まれ、レビューなどの決め手が伝わる状態をつくる。若年層は削る支出と守る支出を分けている。節約と競うのではなく、守られている支出（趣味、推し、体験）の隣に自社の価値を置く。"
+        },
+        {
+          "heading": "横断考察⑤｜働く・お金・将来——頑張りの回収が見えないなかで、降りるか、自分の規模で選ぶか",
+          "body": "働いても報われにくいという感覚とお金の不安が重なり、若者は「降りる」か「自分の規模で選ぶ」かを選んでいた。月初はZ世代の就職希望先が「オフィスから工場へ」変わる動き・「会社を好きな20代の3人に1人が転職検討」、月半ばは「中間管理職を拒む」・「懸命に働くを美徳と思わない若年層」・「結婚するつもりはない35%」・中国の毛沢東選集ブーム、月後半は「出世なんてコスパが悪すぎる」・Z世代の7割が親から援助「半自立」・「欧州でZ世代デモが起きない日本」、月末は「仕事の半分以上が無意味」20〜30代4割超・「世界の若者は結婚・子どもを望むが経済的余力なし」・「絶望するZ世代は実は相続の恵まれた勝ち組」という皮肉が並んだ。頑張りが報われる確信が薄いなかで、若者は出世・結婚から距離を取る、仕事に意味を問う、自分の規模で起業するという複数の道を取っていた。【企業への示唆】若手に対して昇進と責任の魅力を、報酬だけでなく意味・裁量・学びで再設計する。「仕事の意味」は、AI導入で作業が増減するなかで、本人がどの判断に関わっているかとして伝える。"
+        },
+        {
+          "heading": "横断考察⑥｜言葉と推し——流行語が、世代の輪郭と居場所をつくる",
+          "body": "言葉は、世代を括るために使われ、同時に、小さな居場所をつくり、世代間のずれを見せた。月初は「チャッピー構文」「韓本語」「maxxing」と流行語の並走・新語流行語大賞候補30語発表、月半ばは「フレネミー」の新用法・「冷笑系」・「ホビ垢」・SHIBUYA109トレンド大賞、月後半は「おじさん構文」の学術発表・絵文字の世代差・LINEの文章の長さへのモヤモヤ、月末は「Z世代をひとくくりにできるのか」という問いが出た。流行語や賞は世代を括る道具として働きながら、小さな集団（ホビ垢、日記界隈、推し）の内側では居場所の合言葉として働いていた。月末には「Z世代」を一つにまとめることへの疑いも出た。【企業への示唆】世代の言葉を借りるときは、意味と使われる文脈を確かめる。同じ言葉でも、小さな集団の内側と外側で意味が変わる。「Z世代」を一つにまとめず、小さな集団（趣味、場、推し）ごとに接点を持つ。"
+        },
+        {
+          "heading": "結論——刺激を設計する側が、回復も設計する",
+          "body": "11月のZ世代を一か月で圧縮すると、「刺激に引かれる自覚が言葉になり、回復の場を自分で探した月。ただし、その場づくりの設計は、まだ個人の努力に任されていた」。今月の問いRecovery Gapに対して、差を縮める三つの条件が読み取れた。一つは、刺激と回復の往復を本人が調整できる設計を持っていること。二つは、「つながり」ではなく「居場所」を、少人数・オフライン・いつでも抜けられる形で持てること。三つは、新人と学生が判断し、失敗し、確かめる経験を積む場を、AI導入の計画と並べて持つこと。刺激を設計する側が、回復も設計する。つなげる側が、居場所も設計する。任せる側が、経験も残しておく。今月の核心——刺激が最大化された11月、Z世代の関心は「何が流行るか」から「刺激と回復を、自分で選び直せるか」へ移った。次月に持ち越す問い：刺激を増やす設計と同じ強さで回復を支える設計（通知、休止、静かな体験）を持てているか。未成年の利用で年齢の確認と会話・利用データの扱いを初期設定で決められているか。「つながり」の指標と別に「居場所」としてのつながりを測る物差しを持てているか。手を動かす過程に意味がある体験を効率化と自動化から守る判断ができているか。新人や学生が判断し失敗し確かめる経験を積む場をAI導入の計画と並べて設計できているか。"
+        }
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "type": "weekly",
     "id": "2026-11-24_2026-11-27",
     "title": "2026/11/24-11/27 Z世代・若年層関連記事と考察",
     "period": {
@@ -252,9 +701,59 @@
         "title": "アーバンリサーチが挑む「脱・同質化」 渋谷パルコの新業態は若手社員の熱量で勝負",
         "url": "https://news.yahoo.co.jp/articles/e676b75d06f039e58a58054d85019e4e93b3a4a0",
         "status": "ok"
+      },
+      {
+        "title": "8年ぶりの新機種「INFOBAR ZERO」はLINEもSNSも使えない。実機でわかる原点回帰の魅力と懸念",
+        "url": "https://www.businessinsider.jp/article/2611-kddi-infobar-zero-retro-dumbphone/",
+        "status": "ok"
+      },
+      {
+        "title": "「無謀な人体実験に等しい」東大教授・酒井邦嘉氏が危険視する子どもの脳発達へのAIの悪影響とは？",
+        "url": "https://bunshun.jp/articles/-/93629",
+        "status": "ok"
+      },
+      {
+        "title": "AI時代に大学は「判断力」をどう測り、育てるか",
+        "url": "https://forbesjapan.com/articles/detail/108387",
+        "status": "ok"
+      },
+      {
+        "title": "リーダーの座を継いだミレニアル世代が「自分の基盤」を築くべき理由",
+        "url": "https://forbesjapan.com/articles/detail/108663",
+        "status": "ok"
+      },
+      {
+        "title": "「これからのあたりまえ」はどうつくる？──学生記者の質問に三浦崇宏・嶋浩一郎らが答えた、PRの本質",
+        "url": "https://www.advertimes.com/20261120/article564397/",
+        "status": "ok"
+      },
+      {
+        "title": "「若年層にはCTV」が正解とは限らない TV×CTVの最適配分は「何を最大化するか」で変わる",
+        "url": "https://www.advertimes.com/20261124/article564361/",
+        "status": "ok"
+      },
+      {
+        "title": "「日本版AI失業」は新卒採用減と日本型雇用の終わり？：事務職「減らす」2割、三菱電機やパナも採用減",
+        "url": "https://news.yahoo.co.jp/expert/articles/523c7b912b4af74cb0ed8dc66790c619aad3b3db",
+        "status": "ok"
+      },
+      {
+        "title": "ノーベル賞受賞経済学者のポール・クルーグマンが考える、学生たちのChatGPTの正しい使い方とは",
+        "url": "https://toyokeizai.net/articles/-/964758",
+        "status": "ok"
+      },
+      {
+        "title": "クリスマスに、子どもにAIおもちゃを買うのはやめて。性的な会話、中国政府の主張、突然のサポート終了という落とし穴",
+        "url": "https://www.businessinsider.jp/article/2611-argument-against-buying-ai-toy-for-kids-black-friday/",
+        "status": "ok"
+      },
+      {
+        "title": "スペイン政府が「TikTok事業の一時停止」を要請 NPOが告発、児童性的虐待のコンテンツを放置か",
+        "url": "https://news.yahoo.co.jp/articles/98c3d2bc9b95d6cd741ee3724a29b051e3e3144d",
+        "status": "ok"
       }
     ],
-    "article_count": 49,
+    "article_count": 59,
     "essay": {
       "title": "「ドパガキ」が年間大賞になった週──Z世代の2026年をひとつの語が総括する",
       "summary": "2026年11月第4週は、SimejiとモナキがともにZ世代年間トレンド大賞として「ドパガキ」を選定したことで、2026年のZ世代を象徴するキーワードが確定した週だった。同時に「職場のAIに最も関心が薄いのはZ世代」という逆説的な調査結果が複数メディアで報じられ、AIをめぐるZ世代像が「活用する世代」から「距離を置く世代」へと反転しはじめている。孤独（米18〜29歳の79%に社会的つながりの欠如）、非婚、半自立、仕事の無意味感（4割超）が重なり、「ちいかわによる静かな抵抗」という英研究者の分析が象徴するように、Z世代の対抗戦略は叫びではなく可愛さと沈黙に宿っている。",
@@ -519,9 +1018,29 @@
         "title": "若者が避ける「話がつまらない年上」の特徴6選",
         "url": "https://machicon.jp/koigaku/column/479192/",
         "status": "ok"
+      },
+      {
+        "title": "AI使用を拒むアメリカの学校にグーグルが「究極の脅し」 教育関係者は子どものAIへの関わり方をコントロールしたいが…",
+        "url": "https://toyokeizai.net/articles/-/964618",
+        "status": "ok"
+      },
+      {
+        "title": "カリフォルニア工科大学の数学の授業に出てみた。AIで解かれてしまうので、教授はもう宿題を採点していなかった",
+        "url": "https://www.businessinsider.jp/article/2611-ai-math-class-university-homework-caltech-careers/",
+        "status": "ok"
+      },
+      {
+        "title": "ドンキ、トイザらス買収の目的は新しい「時間の入り口」 幼児・子ども〜大人と続く生活LTVの拡張",
+        "url": "https://markezine.jp/article/detail/78010",
+        "status": "ok"
+      },
+      {
+        "title": "「Google検索の利用禁止」をアメリカの複数の学区が検討中、学生のAI使用を禁止した影響でGoogle検索も一緒に利用できなくなるため",
+        "url": "https://gigazine.net/news/20261119-school-consider-ditching-google-search/",
+        "status": "ok"
       }
     ],
-    "article_count": 43,
+    "article_count": 47,
     "essay": {
       "title": "「若手切り捨て」と「AI友情」──Z世代が直面する二つの不在",
       "summary": "2026年11月第3週は、企業の37%が「新人を育てるよりAIを使ったほうがマシ」と判断したという報告と、Z世代の3人に1人以上がAIに友情を求めているというWIREDの調査が、奇妙な対称性を持って並んだ週だった。職場では若手が排除され、私生活ではAIが人間の代替になっている。「欧州でZ世代デモが起きない日本」「7割が親から援助」「恋人も好きな人もいない6割」が示すのは、怒りでも熱狂でもなく、静かな「達観」として現れるZ世代の適応戦略だ。",
@@ -896,9 +1415,59 @@
         "title": "推しに本気で恋する「リアコ女子」が増えている？ 女性の5人に1人が経験！ 推し活と現実の恋愛の境界線",
         "url": "https://wedding.mynavi.jp/us/article/74274/",
         "status": "ok"
+      },
+      {
+        "title": "AIを禁止したら、検索も使えない？ Googleの学校向け新方針にニューヨーク市長も反発",
+        "url": "https://www.gizmodo.jp/article/2611-google-school-ai-search-policy/",
+        "status": "ok"
+      },
+      {
+        "title": "Meta expands Instagram's AI age-guessing tech globally",
+        "url": "https://techcrunch.com/2026/11/09/meta-expands-instagrams-ai-age-guessing-tech-globally/",
+        "status": "ok"
+      },
+      {
+        "title": "「AIが書いた文章は感動しない」AI自身に理由を聞いてみたら…人間にしかできないこと、働く意味とは？",
+        "url": "https://jbpress.ismedia.jp/articles/-/97887",
+        "status": "ok"
+      },
+      {
+        "title": "Google検索のAI統合は「改善」か「押し付け」か - 学校が求める「外す選択肢」",
+        "url": "https://news.mynavi.jp/techplus/article/techtopia-78/",
+        "status": "ok"
+      },
+      {
+        "title": "小学生の作品にも「AIくさい」 批判を呼び込む犬笛と正義の暴走、疑いが攻撃に変わる社会",
+        "url": "https://news.yahoo.co.jp/articles/d44d1572365855d5c42d98f560de10bf9034065e",
+        "status": "ok"
+      },
+      {
+        "title": "「年内入試」での生成AI活用めぐり大学の対応分かれる",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261111de73858",
+        "status": "ok"
+      },
+      {
+        "title": "小学生が「AIで作文を書く」は禁止するべきか？",
+        "url": "https://news.yahoo.co.jp/articles/b82be9f334195a32e2e577ee474dfe3962d758ae",
+        "status": "ok"
+      },
+      {
+        "title": "「AIに『中学生らしく書いて』と指示」教員が「もう見抜けない」とお手上げ 「全面禁止論」に納得も現場が直面する残酷な現実",
+        "url": "https://news.yahoo.co.jp/articles/0c00236d12e0522217bc8a317073a504dd18c6f1",
+        "status": "ok"
+      },
+      {
+        "title": "「SNS利用で気をつけていること」、顔出し写真公開よりも危険な投稿はトップ3",
+        "url": "https://news.yahoo.co.jp/articles/096aec8d12e26d6beb4ee5392eb34a7786e2fdbf",
+        "status": "ok"
+      },
+      {
+        "title": "テレビの前の一家団欒が消滅 テレビドラマを知らないイマドキの小学生たち",
+        "url": "https://news.yahoo.co.jp/articles/d2bd071b904204bca981993765f6d701cea9c3ec",
+        "status": "ok"
       }
     ],
-    "article_count": 65,
+    "article_count": 75,
     "essay": {
       "title": "「ひとり」と「ログアウト」の同時選択──Z世代が距離を置き始めたもの",
       "summary": "2026年11月第2週は、Z世代が「ひとりのままでいること」を積極的に選ぶ「ソロマキシング」（WIRED）とAIブームからの「ログアウト」（Forbes）が同時に報じられた週だった。SHIBUYA109 lab.トレンド大賞2026では「ドパ」と「セロ」を行き来するZ世代が公式化され、孤独と繋がりの逆説（友達多いのに孤独60%、本音で話せる友達いない20%）が複数の調査で確認された。「冷笑系」「ドパガキ」「ばりきまずい」など新語が次々登場し、Z世代の感情語彙が細分化し続けている。",
@@ -1228,9 +1797,49 @@
         "title": "令和の若者の親子関係大調査！親と「恋バナは？」「一緒に遊びに行く？」「友達みたい？」（ワカモノリサーチ／PR TIMES）",
         "url": "https://prtimes.jp/main/html/rd/p/000000257.000162122.html",
         "status": "ok"
+      },
+      {
+        "title": "米メタの巨額和解が突きつけるSNS規制の新局面、競合巻き込む「時間制限」と問われる実効性",
+        "url": "https://news.yahoo.co.jp/expert/articles/f23b84d27bcb632054176339b85f6e653d0761ef",
+        "status": "ok"
+      },
+      {
+        "title": "ミレニアル世代が求めるのは「歩いて暮らせる郊外」。アメリカの住宅購入者の63%が、そのためなら高くても払う",
+        "url": "https://www.businessinsider.jp/article/2611-millennials-want-walkable-suburbs-third-spaces/",
+        "status": "ok"
+      },
+      {
+        "title": "学校で「Google検索」が使えなくなる？ 生徒向けAI機能の波紋、AIがAIを解析・編集する衝撃研究",
+        "url": "https://news.yahoo.co.jp/articles/ec235d9562920ddd1cbbe6e24663654c4d9920b8",
+        "status": "ok"
+      },
+      {
+        "title": "AI時代に通用する「学び方」、米マサチューセッツ工科大学の講義「無償公開」にヒント",
+        "url": "https://news.yahoo.co.jp/articles/0204655e723c75b36f46dbad25d8821beb33c0d5",
+        "status": "ok"
+      },
+      {
+        "title": "グーグル、学校アカウントでAI利用を禁止可能に ただし検索も制限",
+        "url": "https://news.yahoo.co.jp/articles/4ad1d8446ab2d36b9fb1889f8b5ec692935f91c5",
+        "status": "ok"
+      },
+      {
+        "title": "子どもたちの想像力を育む「アナログなAI体験」電通とPLAY! PARKのチャレンジ",
+        "url": "https://dentsu-ho.com/articles/9898",
+        "status": "ok"
+      },
+      {
+        "title": "無印良品で相次ぐ「子ども服」取り扱い終了、なぜ？ 今年に入って少なくとも10店舗で告知",
+        "url": "https://www.advertimes.com/20261105/article563122/",
+        "status": "ok"
+      },
+      {
+        "title": "AIの時代になぜ？名門校がこぞって生徒に課す「英語の宿題」の意外な中身",
+        "url": "https://news.yahoo.co.jp/articles/f8e8d6da49c53195bf106f25ce5d2f2a47a5873c",
+        "status": "ok"
       }
     ],
-    "article_count": 56,
+    "article_count": 64,
     "essay": {
       "title": "「タイパは人類の大敵」と「チャッピー構文」——Z世代がAIの言語と自分の言語を区別し始めた週",
       "summary": "今週を象徴するのは二つの逆説だ。「タイパは人類の大敵」という研究が注目され（NewsPicks）、Z世代が「95分かけて店舗に行く」という調査が出た（AMP）——タイパを追求してきたはずのZ世代が、タイパの限界に自ら気づき始めた。同時に「チャッピー構文（結論から言うね、というAIの口癖が人間に移った）」という言語現象が登場し（ITmedia）、「maxxing（自己最大化）」が今年の流行語候補になり（Gizmodo）、ちいかわが流行語大賞に「現象」として候補入りした（アドタイ）。AIの言語が人間に浸透する一方、若年層はインフルエンサーよりも生成AIを「商品情報の信頼源」として使う段階に入った（日経）。Z世代はAIに染まりながら、同時にAIとの差異を言語化し始めている。",
