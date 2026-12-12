@@ -1,6 +1,338 @@
 [
   {
     "type": "weekly",
+    "id": "2026-12-07_2026-12-11",
+    "title": "2026年第50週（12/7-12/11）Z世代・若年層 週次考察",
+    "period": {
+      "start": "2026-12-07",
+      "end": "2026-12-11"
+    },
+    "articles": [
+      {
+        "title": "AIで「ガクチカ」を盛った就活生の末路。「カナダ留学」も「リーダー経験」も嘘、入社後はPCも使えず（SPA!） - Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/articles/0db3c92c8d3ea817c9220647eb2314ae607e3675",
+        "status": "unread"
+      },
+      {
+        "title": "AIに学ばせるデータ作りが副業に！SNS運用やショート動画編集など、スマホやパソコンで始める「今どきの副業」3選 | TRILL【トリル】",
+        "url": "https://trilltrill.jp/articles/5238811",
+        "status": "unread"
+      },
+      {
+        "title": "やっぱり「setlog」が入ってた。Appleが選ぶ2026年のベストアプリから注目の3つ（ライフハッカー・ジャパン）",
+        "url": "https://news.yahoo.co.jp/articles/589b5387531d86f66f9e228c47a195e3405c170e",
+        "status": "unread"
+      },
+      {
+        "title": "米国のZ世代があえて「ガラケー」を選ぶ理由、背景にはスマホ依存とAI疲れ | TRILL【トリル】",
+        "url": "https://trilltrill.jp/articles/5242935",
+        "status": "unread"
+      },
+      {
+        "title": "「Z世代は忘年会に参加したい」20代は最も積極的？背景にある「遠慮がち上司問題」識者が分析…パワハラの改善で「若手の「放置」という別の問題も」「先輩から学びたい若手には物足りない」（ABEMA TIMES） - Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/articles/277f3de256470674b63d1faef50dcb90952e618d",
+        "status": "unread"
+      },
+      {
+        "title": "小型スマートフォンは復活する？ 「Enough Phone」の挑戦 | WIRED.jp",
+        "url": "https://wired.jp/article/big-tech-abandoned-the-small-phone-the-enough-phone-wants-to-save-it/",
+        "status": "unread"
+      },
+      {
+        "title": "1年分の日記をAIに全部読ませてみたら、私が思っていたのと少し違う1年が見えた（ロケットニュース24）",
+        "url": "https://article.yahoo.co.jp/detail/70f9f4f4d5c339eaf128d57f100b278a3de63e85",
+        "status": "unread"
+      },
+      {
+        "title": "習近平は｢検閲済みAI｣で2億人の子どもに何を教えるのか…中国製AIが｢天安門事件｣の真実を隠す\"3つの手口\"（プレジデントオンライン）",
+        "url": "https://news.yahoo.co.jp/articles/e916f9356eebcd9156c3965e6cf308d8f915ac64",
+        "status": "unread"
+      },
+      {
+        "title": "ＡＩ「読書感想文」に戸惑う教師、違和感頼りに見極め…「使いこなす感想文」にかじ切る学校も（読売新聞オンライン）",
+        "url": "https://news.yahoo.co.jp/articles/02d01aac505c0245595ddd793e74b16a872e166d",
+        "status": "unread"
+      },
+      {
+        "title": "【データ出現】若者が「AIに強い仕事」へ移り始めた（NewsPicks）",
+        "url": "https://newspicks.com/news/18047186/body/",
+        "status": "unread"
+      },
+      {
+        "title": "TikTok、「The Year on TikTok 2026 in Music」発表 日本のトップソングはサカナクション「夜の踊り子」 | Musicman",
+        "url": "https://www.musicman.co.jp/business/755350",
+        "status": "unread"
+      },
+      {
+        "title": "スマホで時間がわかるのに、なぜ腕時計は売れるのか？ セイコー、シチズンが大幅増益、カシオが原宿に新店舗…若者から大人まで魅了する腕時計の「新たな価値」 | 集英社オンライン",
+        "url": "https://shueisha.online/articles/-/259422",
+        "status": "unread"
+      },
+      {
+        "title": "「16歳未満SNS禁止法」がオーストラリアで施行されて1年の間にMetaは150万件以上のアカウントを削除した - GIGAZINE",
+        "url": "https://gigazine.net/news/20261207-meta-removed-1-5-million-accounts/",
+        "status": "unread"
+      },
+      {
+        "title": "【欧米で大流行中!!】お金がなくても幸せに生きられる「買わない生活」とは？ | NO NEW THINGS | ダイヤモンド・オンライン",
+        "url": "https://diamond.jp/articles/-/404499",
+        "status": "unread"
+      },
+      {
+        "title": "モナキはなぜ 「一発屋」 で終わらなかったのか それは歌手であると同時に、優れた 「TikToker」 でもあったから TikTok幹部が明かした人気の秘密 - Page 2（AdverTimes.）",
+        "url": "https://www.advertimes.com/20261207/article566585/2/",
+        "status": "unread"
+      },
+      {
+        "title": "まさかの近畿大学がTikTokで受賞 「スマホの世界だけに生きることにいたしました」 17万5000部の大学案内を廃止した大胆な広報戦略 - Page 2（AdverTimes.）",
+        "url": "https://www.advertimes.com/20261207/article566617/2/",
+        "status": "unread"
+      },
+      {
+        "title": "友達だと思ったら敵だった 「フレネミー」の生態 コンテンツも続々（日経クロストレンド）",
+        "url": "https://xtrend.nikkei.com/atcl/contents/18/00630/00032/",
+        "status": "unread"
+      },
+      {
+        "title": "サイバーエージェントがトーハンと連携 書店を推し活の新拠点に（日経クロストレンド）",
+        "url": "https://xtrend.nikkei.com/atcl/contents/18/01531/00001/",
+        "status": "unread"
+      },
+      {
+        "title": "GitHubの元CEOが、新しいスタートアップで14歳を採用した。AIコーディングの時代に有利なのは若手か、ベテランか（Business Insider Japan）",
+        "url": "https://www.businessinsider.jp/article/2612-thomas-dohmke-entire-14-year-old-ai-intern-github-coding/",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代は仕事に「やりがい」を求めない? 職場のストレス・休日・年収から見えた就活生と社会人の違いとは｜Infoseekニュース（Infoseek）",
+        "url": "https://news.infoseek.co.jp/article/mynavi_3253811/",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代がスマホを離れ実店舗に回帰する傾向も、2027年消費者トレンド6選 米国（Forbes JAPAN）",
+        "url": "https://forbesjapan.com/articles/detail/108351",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代の救世主となるか！上司と部下のすれ違いを減らすツール「おしごとキャラ診断」を提供開始（PR TIMES）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000059.000062523.html",
+        "status": "unread"
+      },
+      {
+        "title": "米国のZ世代労働者、半数以上がAIへの不満から退職を検討（ZDNET Japan）",
+        "url": "https://japan.zdnet.com/article/35255981/",
+        "status": "unread"
+      },
+      {
+        "title": "A 23-year-old used AI to do the work of a 10-person team, and now fears she's automating away her own job（Business Insider）",
+        "url": "https://www.businessinsider.com/junior-hire-entry-level-jobs-ai-fears-obsolescence-2026-12",
+        "status": "unread"
+      },
+      {
+        "title": "Ｚ世代が選ぶ2027年注目トレンド「SHIBUYA109 lab.トレンド予測2027」（PR TIMES）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000450.000033586.html",
+        "status": "unread"
+      },
+      {
+        "title": "若者トレンドに見る消費㊤ 二つの欲求を使い分ける《SHIBUYA109lab.所長の #これ知ってないと気まずい 》（繊研新聞）",
+        "url": "https://senken.co.jp/posts/shibuya109lab-261209",
+        "status": "unread"
+      },
+      {
+        "title": "ウィゴー「界隈別トレンドランキング2026」発表。ネクストトレンド予測には「骨モチーフアイテム」ほか（ECのミカタ）",
+        "url": "https://ecnomikata.com/ecnews/marketing/52562/",
+        "status": "unread"
+      },
+      {
+        "title": "How Hinge turns Gen Z dating insights into relatable campaigns（Marketing Dive）",
+        "url": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
+        "status": "unread"
+      },
+      {
+        "title": "「子どもに勝手にAIを使わせるな」、保護者がGoogleを集団提訴（ギズモード・ジャパン）（Yahoo!ニュース）",
+        "url": "https://news.yahoo.co.jp/articles/41760952b8910303b042d84d872bff134c80240a",
+        "status": "unread"
+      },
+      {
+        "title": "チャッキーよりも怖い？AIおもちゃに「販売停止」を求める声が相次ぐ（Gizmodo）",
+        "url": "https://www.gizmodo.jp/article/2612-ai-toy-safety-concerns/",
+        "status": "unread"
+      },
+      {
+        "title": "AIに恋する10代が増えている？「心の避難所」が「出られない部屋」に変わる前に（Masumi｜ライター） - エキスパート（Yahoo!ニュース）",
+        "url": "https://news.yahoo.co.jp/expert/articles/513013e00429e2defb4d69bf638e9052b86e8a8b",
+        "status": "unread"
+      },
+      {
+        "title": "推し活ならソフトバンク？ 2万人アリーナで5G SA接続率81.1％を実現した通信対策（ケータイ Watch）（Yahoo!ニュース）",
+        "url": "https://news.yahoo.co.jp/articles/7bdfb84b58aeb3202f96ef53351fc0d170ebffa4",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代の現場社員58%が「AIのせいで退職を検討」、経営陣との深刻な認識ギャップ　米国 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+        "url": "https://forbesjapan.com/articles/detail/109543",
+        "status": "unread"
+      },
+      {
+        "title": "日本に｢就職氷河期世代｣が再び生まれかねない…｢AI失業｣の兆しが表れたアメリカで､若者に起きている変化 | PRESIDENT Online（プレジデントオンライン）",
+        "url": "https://president.jp/articles/-/123499",
+        "status": "unread"
+      },
+      {
+        "title": "忘年会の「世代間ギャップ問題」「先輩と繋がりたい」Ｚ世代に対し40・50代は敬遠気味？「チーム力を高める」新しい忘年会のカタチとは | 国内 | ABEMA TIMES | アベマタイムズ",
+        "url": "https://times.abema.tv/articles/-/10295466",
+        "status": "unread"
+      },
+      {
+        "title": "若手社員は「無言で見捨てられる」…怒られず注意もされず、非常識でもスルー…「ハラスメント過敏」の成れの果て｜日刊ゲンダイDIGITAL",
+        "url": "https://www.nikkan-gendai.com/articles/view/life/396560",
+        "status": "unread"
+      },
+      {
+        "title": "「AIの時代に暗記は必要か？」と問う学生に私が伝えていること | Business Insider Japan",
+        "url": "https://www.businessinsider.jp/article/2612-cambridge-professor-explains-why-students-need-facts-ai-era/",
+        "status": "unread"
+      },
+      {
+        "title": "若者の「気分」に寄り添うメディア「Spotify」が示す音声広告の新たな可能性（電通報）",
+        "url": "https://dentsu-ho.com/articles/10010",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代女子のモノづくり、キーワードは「クラフト瞑想」！？（電通報）",
+        "url": "https://dentsu-ho.com/articles/10008",
+        "status": "unread"
+      },
+      {
+        "title": "AIを使って成果を出した若手、そのまま昇進させて大丈夫か？――真の実力を見抜く「1つの質問」（ITmedia）",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/09/news005.html",
+        "status": "unread"
+      },
+      {
+        "title": "【TBリサーチ】就活経験者 93.6％が採用サイトだけでは「信じづらい情報あり」／Z世代1,000人意識調査 情報ニーズから考える着眼点の転換（Excite）",
+        "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-09-13916-65/",
+        "status": "unread"
+      },
+      {
+        "title": "ウォール街はZ世代のリアルを知りたがっている…現役高校生が金融メディアを立ち上げ、読者2万8000人を獲得（Business Insider Japan）",
+        "url": "https://www.businessinsider.jp/article/2612-gen-z-finance-newsletter-passing-the-torch/",
+        "status": "unread"
+      },
+      {
+        "title": "企業がZ世代を定着させるためには、単に給与を上げるだけでなく、どのような変化を起こす必要があるのでしょうか？（Vietnam.vn）",
+        "url": "https://www.vietnam.vn/ja/muon-giu-chan-gen-z-doanh-nghiep-can-thay-doi-gi-thay-vi-chi-tang-luong",
+        "status": "unread"
+      },
+      {
+        "title": "ビットコイン「100万ドル到達」予言、AIパニックで暴落もTikTok世代の資金流入で上昇（Forbes JAPAN）",
+        "url": "https://forbesjapan.com/articles/detail/109504",
+        "status": "unread"
+      },
+      {
+        "title": "年会費「5万円超」でも20代会員「2年で3倍」に アメックス・ダイナースの牙城を崩した「金属製クレカ」（ITmedia）",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/10/news023.html",
+        "status": "unread"
+      },
+      {
+        "title": "BeRealzとは？ Z世代向けマーケティングサービスの活用事例（Web担当者Forum）",
+        "url": "https://webtan.impress.co.jp/e/2026/12/10/53634",
+        "status": "unread"
+      },
+      {
+        "title": "K-POPハマる若者 背景に韓国政策（Yahoo!ニュース）",
+        "url": "https://news.yahoo.co.jp/pickup/6605704",
+        "status": "unread"
+      },
+      {
+        "title": "若者の結婚離れは本当？ 令和世代のリアルな結婚観（dメニューニュース）",
+        "url": "https://topics.smt.docomo.ne.jp/article/journal/life/journal-74394",
+        "status": "unread"
+      },
+      {
+        "title": "AIと労働市場が若者に与える影響：5つの予測（WIRED.jp）",
+        "url": "https://wired.jp/article/sz-how-the-job-market-will-shape-the-next-generation/",
+        "status": "unread"
+      },
+      {
+        "title": "【ワカモノリサーチ調査】令和の若者に聞いた！もし、受験がなく無条件で行けるなら入学してみたい大学ランキング！（PR TIMES）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000279.000162122.html",
+        "status": "unread"
+      },
+      {
+        "title": "「AIが得意なのはベテラン開発者の時短だった」 若手が採られない時代に積み上がる「人材負債」（＠IT）（Yahoo!ニュース）",
+        "url": "https://news.yahoo.co.jp/articles/6f542afd2cb305d386c7e20e39d8e7e810ffe771",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代の社会人、57%が年収500万円以上を希望 - 実際に稼いでいる人は何割?｜Infoseekニュース（Infoseek）",
+        "url": "https://news.infoseek.co.jp/article/mynavi_3254891/",
+        "status": "unread"
+      },
+      {
+        "title": "「スマホから逃げられる場所」 海外のZ世代がこぞって向かう場所とは（クーリエ・ジャポン）（Yahoo!ニュース）",
+        "url": "https://news.yahoo.co.jp/articles/f69206c5f0e4ae89c11e69b2b1e0b3703ec1064a",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代が知りたい採用情報、職場の雰囲気は企業予想に7.5ポイント差（Dellows News）",
+        "url": "https://news.dellows.jp/1625530/",
+        "status": "unread"
+      },
+      {
+        "title": "イギリスのZ世代はTikTokをやめ、手書きの手紙を書き始め、切手を使うようになっている。（Vietnam.vn）",
+        "url": "https://www.vietnam.vn/ja/gen-z-o-anh-bo-tiktok-tap-viet-thu-tay-va-dung-tem-gui-thu",
+        "status": "unread"
+      },
+      {
+        "title": "α世代が考える理想の結婚年齢は24.7歳！『nicola』『ニコプチ』と読者コミュニティ「ガールズラボ」が2026年ヒットトレンドを発表！（PR TIMES）",
+        "url": "https://prtimes.jp/main/html/rd/p/000003467.000047877.html",
+        "status": "unread"
+      }
+    ],
+    "article_count": 56,
+    "essay": {
+      "title": "「新人の席」とAI、そして画面から離れる手──若手を迎える側の設計が問われた週",
+      "summary": "2026年12月第2週は、AIが若手の入口を狭めるという不安が、米国の現場社員調査や「人材負債」の議論として具体化した週だった。一方で忘年会をめぐる世代間のすれ違いや、若手が「無言で見捨てられる」という指摘は、迎える側の関わり方の問題も浮かび上がらせた。画面の外では、ガラケーや小型スマホ、腕時計、手書きの手紙、書店といった物理的な接点への関心が並び、AIとSNSから距離を取る動きが広がった。子どもとAIをめぐる規制・訴訟の記事も重なり、使う側の自覚だけでなく設計側の責任が問われている。",
+      "period_definition": "AIで若手の席が狭まるなか、迎える側の関わり方と、画面の外の居場所づくりが同時に問われた週。",
+      "keywords": [
+        "新人の席",
+        "人材負債",
+        "AIと退職検討",
+        "若手の放置",
+        "忘年会の世代差",
+        "16歳未満SNS禁止",
+        "ガラケー回帰",
+        "買わない生活",
+        "書店と推し活",
+        "トレンド予測2027"
+      ],
+      "sections": [
+        {
+          "heading": "AIは若手の席を狭めるのか──不安の具体化と「確かめる力」の問い",
+          "body": "今週は、先週までの「新人の席」の議論が、数字と事例を伴って具体化した。米国ではZ世代の現場社員が「AIのせいで退職を検討」し、経営陣との認識ギャップが指摘された。日本でも「AI失業」の兆しを米国に見る記事や、若手が採られない時代に積み上がる「人材負債」の記事が並んだ。一方で、AIで10人分の仕事をこなした23歳が自分の職を自動化する不安を語り、成果を出した若手を昇進させてよいかを問う記事も出た。論点は「AIを使えるか」から、使った成果の中身を説明できるか、暗記や基礎をどこで身につけるかへ移っている。"
+        },
+        {
+          "heading": "「放置」という別の問題──若手は関わりたく、上司は遠慮する",
+          "body": "職場では、若手と上司の間の遠慮が二重に表れた。忘年会は20代が積極的に参加したい一方、40〜50代は敬遠気味という調査があり、パワハラ対策の裏側で若手が「無言で見捨てられる」という指摘も重なった。若手が望むのは距離を詰めることではなく、先輩から学べる関係である。やりがいを強く求めない、年収は一定の水準を望む、給与だけでは定着しないといった記事も、安心して関われる場の設計が先にあることを示す。上司と部下のすれ違いを減らす診断ツールが登場したのも、この文脈で読める。"
+        },
+        {
+          "heading": "子どもとAI・SNS──使う側の自覚から、作る側の責任へ",
+          "body": "10代以下をめぐる記事は、個人の使い方ではなく設計と規制の側に重心が移った。オーストラリアの16歳未満SNS禁止法が1年を迎え、Metaが大量のアカウントを削除したと報じられた。保護者がGoogleを集団提訴し、AIおもちゃには販売停止を求める声が出た。AIに恋する10代の記事は、心の避難所が出られない部屋に変わる前の関わり方を問う。学校ではAI読書感想文に教師が戸惑い、使いこなす感想文へかじを切る動きもある。禁止か活用かの二択ではなく、年齢確認、データの扱い、関わり方の初期設定が論点になった。"
+        },
+        {
+          "heading": "画面の外へ──ガラケー、小型スマホ、腕時計、手書きの手紙",
+          "body": "スマホとAIへの疲れは、物理的な接点への関心として現れた。米国Z世代のガラケー選択、小型スマホ「Enough Phone」、腕時計の売れ行き、英国Z世代の手書きの手紙、海外Z世代が向かうスマホから逃げられる場所が並んだ。消費では、欧米で広がる「買わない生活」や実店舗回帰の記事が重なる。書店を推し活の新拠点にする動きや、手を動かす「クラフト瞑想」も同じ流れにある。一方で、AppleのベストアプリにSetlogが入るなど、つながりすぎない設計のデジタルも選ばれている。画面を捨てるのではなく、距離を調整する手段として選び直している。"
+        },
+        {
+          "heading": "2027年トレンド予測──二つの欲求を使い分ける消費と、推しの場づくり",
+          "body": "年末のトレンド予測が一斉に出た。SHIBUYA109 lab.の2027年予測や、ウィゴーの界隈別ランキングは、若者の消費が一つの流行ではなく、複数の欲求を使い分けていることを示す。TikTokの年間ランキング、モナキの記事、金属製クレカで20代会員が増えたという話は、推しと体験に対する支出の優先度の高さを映す。推し活を支えるアリーナの通信対策のように、場の体験を整える投資も見えた。世代で一括りにするより、界隈と場ごとに接点を持つことが、来年のマーケティングの前提になりそうだ。"
+        }
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "type": "weekly",
     "id": "2026-11-30_2026-12-04",
     "title": "2026年第49週（11/30-12/4）Z世代・若年層 週次考察",
     "period": {
