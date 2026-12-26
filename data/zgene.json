@@ -1,6 +1,368 @@
 [
   {
     "type": "weekly",
+    "id": "2026-12-21_2026-12-25",
+    "title": "2026年第52週（12/21-12/25）Z世代・若年層 週次考察",
+    "period": {
+      "start": "2026-12-21",
+      "end": "2026-12-25"
+    },
+    "articles": [
+      {
+        "title": "なぜ「マックで女子高生が言ってた」なのか？ 言語学者が解き明かす「SNS構文」の正体（All About）",
+        "url": "https://news.yahoo.co.jp/articles/9ff349be5efefc1ea299ca6200aa6c7c44f55c9c",
+        "status": "unread"
+      },
+      {
+        "title": "ネット依存よりも怖い、子どもたちが失う「心の免疫力」｜安藤大作｜教育専門家(日本民間教育協議会会長・安藤塾創業者)",
+        "url": "https://comemo.nikkei.com/n/ne802cabab749",
+        "status": "unread"
+      },
+      {
+        "title": "ショート動画を「やめられない」大人は半数超　「ドパおじ」「ドパおば」から抜け出すヒントは若者にあった（1/2 ページ） - ITmedia Mobile",
+        "url": "https://www.itmedia.co.jp/mobile/spv/2612/11/news014.html#smartnews_mobile",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代は「あたりまえパレット」世代に 大学生意識調査2026発表（AdverTimes.）",
+        "url": "https://www.advertimes.com/20261218/article568074/2/",
+        "status": "unread"
+      },
+      {
+        "title": "好きな広告1位はマクドナルド 大学生が語る広告離れの背景（AdverTimes.）",
+        "url": "https://www.advertimes.com/20261218/article568108/",
+        "status": "unread"
+      },
+      {
+        "title": "サンタさんに何をお願いする？→「現金」「ファンクラブ会費」…クリスマスプレゼントが生々しい問題 親の約半数が「経済的に無理」（AdverTimes.）",
+        "url": "https://www.advertimes.com/20261218/article568109/",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代、過去の若者より裕福なのになぜ不満なのか－資産より重要な経済的機会（Bloomberg）",
+        "url": "https://www.bloomberg.com/jp/news/articles/2026-12-20/TPFTMMVTTCZT00",
+        "status": "unread"
+      },
+      {
+        "title": "2027年、米国経済に忍び寄る「静かな景気減速」、若者の採用減が消費に逆風、日本では「消えた経験」が課題に 【生成AI事件簿】若者の仕事が2つ減ると別の仕事が1つ減るとの試算、AI時代の米国に潜む雇用と消費の連鎖(1/5)（JBpress）",
+        "url": "https://jbpress.ismedia.jp/articles/-/98639",
+        "status": "unread"
+      },
+      {
+        "title": "小中学生の5人に1人が「AIがあれば勉強は不要」…α世代に広がる「AI格差」という新たな「教育格差」（with class）",
+        "url": "https://withonline.jp/with-class/education/topics-education/FnfO2",
+        "status": "unread"
+      },
+      {
+        "title": "【信頼度4.9％】就活生の74.1％がAIで企業を調べたい一方、信頼は5％未満！博報堂が2,582名調査を発表 #Z世代PICK | 大学入学・新生活 | 学生トレンド・流行 | マイナビ 学生の窓口",
+        "url": "https://gakumado.mynavi.jp/gmd/articles/93955",
+        "status": "unread"
+      },
+      {
+        "title": "AIに「感情を共有できる」人は利用経験者の半数　20代男性では親友を上回る | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+        "url": "https://forbesjapan.com/articles/detail/109714",
+        "status": "unread"
+      },
+      {
+        "title": "InstagramとFacebook、10代の利用を1日2時間に制限。深夜はアクセス禁止（Gizmodo）",
+        "url": "https://www.gizmodo.jp/article/2612-meta-teen-accounts-usage-limit/",
+        "status": "unread"
+      },
+      {
+        "title": "【14歳～20歳の若者に聞いた！】大人の悩みだと思っていたのに…「1年が早い」と感じる人はどれぐらい？（デイリースポーツ）",
+        "url": "https://www.daily.co.jp/society/life/2026/12/21/0021158793.shtml",
+        "status": "unread"
+      },
+      {
+        "title": "若者の消費意欲は、社会人3～4年目に炸裂する！？～大広若者研究所「D'Zlab.」がA25層の「炸裂消費」に着目し、次世代顧客との接点づくりを考察～ (2026年12月21日掲載) - ライブドアニュース（ライブドアニュース）",
+        "url": "https://news.livedoor.com/pr_topics/detail/33117138/",
+        "status": "unread"
+      },
+      {
+        "title": "スマホ育ちのZ世代がCDを買っている。米CD販売16%増、サブスクの何が不満なのか？（Business Insider Japan）",
+        "url": "https://www.businessinsider.jp/article/2612-news-gen-z-is-making-cds-fashionable-again/",
+        "status": "unread"
+      },
+      {
+        "title": "コーチ、Z世代主導の物語でマーケティングに勝機を見出す（fashionunited.jp）",
+        "url": "https://fashionunited.jp/news/fashion/koti-zshi-dai-zhu-dao-nowu-yu-demaketeingunisheng-ji-wojian-chu-su/20261221586300",
+        "status": "unread"
+      },
+      {
+        "title": "αFind「α世代とクリスマスのおねだりジャーニーについて」｜親を冷静に説得する堅実なα世代像 - ライブドアニュース（ライブドアニュース）",
+        "url": "https://news.livedoor.com/article/detail/33114536/",
+        "status": "unread"
+      },
+      {
+        "title": "「ゾス！」ホワイト企業よりも「体育会系スタートアップ」をあえて選ぶ若者は何を考えているのか？ | ニュースな本 | ダイヤモンド・オンライン",
+        "url": "https://diamond.jp/articles/-/405242",
+        "status": "unread"
+      },
+      {
+        "title": "AIで買い物をする人を調べたら、Z世代だけの変化ではなかった話｜黒瀬",
+        "url": "https://note.com/ai_botman0309/n/na95130496ab8",
+        "status": "unread"
+      },
+      {
+        "title": "企業の7割は「成長環境がある」と認識、若者の実感は4割にとどまり28.5ptの大きなギャップ／株式会社BREXA Holdingsによる調査｜求人ボックスジャーナル",
+        "url": "https://xn--pckua2a7gp15o89zb.com/journal/news/1534/",
+        "status": "unread"
+      },
+      {
+        "title": "AI時代に就職活動をしたコンピューターサイエンス専攻の卒業生7人を追った。新卒エンジニアが直面した「最初の一段」の壁（Business Insider Japan）",
+        "url": "https://www.businessinsider.jp/article/2612-computer-science-graduates-job-market-ai-era/",
+        "status": "unread"
+      },
+      {
+        "title": "「反AIは流行っているが、大きな間違いだ」LinkedIn共同創業者のリード・ホフマン、AIを嫌う大学生に警告（Business Insider Japan）",
+        "url": "https://www.businessinsider.jp/article/2612-reid-hoffman-warns-college-students-against-anti-ai-trend/",
+        "status": "unread"
+      },
+      {
+        "title": "JPMアワード2026学生・若手賞、深夜のLINE連絡やエスカレーターの片側空けに着目した企画が受賞（AdverTimes.）",
+        "url": "https://www.advertimes.com/20261222/article568481/",
+        "status": "unread"
+      },
+      {
+        "title": "「たまごっち」30周年で世界中からラブコール！ Z世代のハートも鷲掴み（クーリエ・ジャポン） - Yahoo!ニュース（Yahoo!ニュース）",
+        "url": "https://news.yahoo.co.jp/articles/1593864c6f7831d9aa6ffcf04f4d916526f6ea37",
+        "status": "unread"
+      },
+      {
+        "title": "AI活用が前提「Z世代向け」経済メディア「人が記事に魂を入れる」（朝日新聞）",
+        "url": "https://www.asahi.com/articles/ASVDQ065VVDQDIFI00KM.html",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代のクリスマスの贈り物「ちょっといいもの」選ぶ傾向 アクセサリーや美顔器…イヤホンも人気（日テレNEWS NNN）",
+        "url": "https://news.ntv.co.jp/category/society/st2b3f39c100ed4b8295f8ff19fb7aaf4f",
+        "status": "unread"
+      },
+      {
+        "title": "seamint.、Z世代向けリサーチサービスを本格提供（Dellows News）",
+        "url": "https://news.dellows.jp/1792023/",
+        "status": "unread"
+      },
+      {
+        "title": "【家族を頼りづらい若者の年末年始】リディラバジャーナル、孤立と住まいを考える3特集を期間限定で無料公開 - PR TIMES｜RBB TODAY（RBB TODAY）",
+        "url": "https://www.rbbtoday.com/release/prtimes2-today/20261222/1433474.html",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代1,000人が選んだジャンル別『2026年トレンド10選』それぞれを詳しく解説！｜MERY",
+        "url": "https://mery.jp/2497378",
+        "status": "unread"
+      },
+      {
+        "title": "【解説】Z世代のプレゼント　ブランド品より「実用性」ともに楽しめる瞬間に価値を置く傾向も（2026年12月22日掲載）｜STV NEWS NNN",
+        "url": "https://news.ntv.co.jp/n/stv/category/society/st5885c39a2ce743f08c69046405d8c5a8",
+        "status": "unread"
+      },
+      {
+        "title": "AI時代も雇用主の7割が「学位を重視」、米最新調査で読み解く、Z世代の大学進学とROI（Forbes JAPAN）",
+        "url": "https://news.yahoo.co.jp/articles/54c2a66f407c9bd153878dda0986a2ff2ff5428d",
+        "status": "unread"
+      },
+      {
+        "title": "約1.4億人が遊ぶ「ロブロックス」　子どもがAIでゲーム制作→数億円稼ぐ未来も近い？　【幹部に聞いた】（ITmedia ビジネスオンライン）",
+        "url": "https://news.yahoo.co.jp/articles/ebbbf4fe872ac3df9b174447824335e2f25093db",
+        "status": "unread"
+      },
+      {
+        "title": "文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く 因果は断定できず（CNET Japan）",
+        "url": "https://japan.cnet.com/article/35256826/",
+        "status": "unread"
+      },
+      {
+        "title": "Gen Z Is Reacting to AI Slop With Visceral and Overwhelming Disgust（Futurism）",
+        "url": "https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop",
+        "status": "unread"
+      },
+      {
+        "title": "少子化の意外な要因はスマホか、恋愛にも異変－iPhoneから見えた変化（Bloomberg）",
+        "url": "https://www.bloomberg.com/jp/news/articles/2026-12-22/TPHP1XRKV2TR00",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代が選ぶ!!「クリスマスに本当に欲しいプレゼントTOP10」【Simejiランキング】（au Webポータル）",
+        "url": "https://article.auone.jp/3eca983f-c075-454a-ada3-3263e3d8b390",
+        "status": "unread"
+      },
+      {
+        "title": "Z世代のトレンド、あなたはどこまで知ってる？2026年のトレンド10問で社内の現在地がわかる「ワカモノテスト」を公開（ニコニコニュース）",
+        "url": "https://news.nicovideo.jp/watch/nw20173526",
+        "status": "unread"
+      },
+      {
+        "title": "『DUNE/デューン 砂の惑星』は、Z世代にとっての『スター・ウォーズ』なのか？（Vietnam.vn）",
+        "url": "https://www.vietnam.vn/ja/dune-part-three-co-phai-la-star-wars-cua-the-he-gen-z",
+        "status": "unread"
+      },
+      {
+        "title": "Cinema United：Z世代の映画館来場が増加、TikTokの数字は何を示しているのか？（Sortir à Paris）",
+        "url": "https://www.sortiraparis.com/ja/pari-de-nani-o-suru-ka/eiga-shirizu/articles/362233-amerika-ying-hua-jie-cinema-unitedno-bao-gao-shuga-mingrakanisuruz-shi-daitotiktokno-guan-xi",
+        "status": "unread"
+      },
+      {
+        "title": "脱タイパ、ドパとセロ 2026年の若者消費を動かした「メンパ」（日経クロストレンド）",
+        "url": "https://xtrend.nikkei.com/atcl/contents/18/01541/00008/",
+        "status": "unread"
+      },
+      {
+        "title": "【ワカモノリサーチ調査】令和の若者に聞いた！２０２６年に鑑賞して面白かった映画ランキング！「鑑賞代が高い」は４割超え！？（ニコニコニュース）",
+        "url": "https://news.nicovideo.jp/watch/nw20170947",
+        "status": "unread"
+      },
+      {
+        "title": "東急エージェンシーのαFind、α世代の欲しいクリスマスプレゼント1位は「推し活グッズ」と調査（au Webポータル）",
+        "url": "https://article.auone.jp/a12396b8-cb26-4be6-ab75-24330ddfe753",
+        "status": "unread"
+      },
+      {
+        "title": "学生が就職したくなるBtoB企業のイメージは「技術」より「人」 就職意向を倍にする企業イメージとは",
+        "url": "https://www.advertimes.com/20261224/article569059/",
+        "status": "unread"
+      },
+      {
+        "title": "ショート動画利用者の48.7％が新たな音楽と出会う、10代は7割　購入・参加はわずか6.6％にとどまる | Media Innovation / デジタルメディアのイノベーションを加速させる",
+        "url": "https://media-innovation.jp/article/2026/12/23/144279.html",
+        "status": "unread"
+      },
+      {
+        "title": "米国ではAIを理由に14万人超の人員削減計画…2027年「AI失業元年」を前に若者の採用に起きている異変｜日刊ゲンダイDIGITAL",
+        "url": "https://www.nikkan-gendai.com/articles/view/life/397310",
+        "status": "unread"
+      },
+      {
+        "title": "じつは「効率化」を進めるほど若手社員は育たなくなる…日本企業が「働き方改革」で見落としてきた重大な問題（黒坂 岳央） | マネー現代 | 講談社",
+        "url": "https://gendai.media/articles/-/174207",
+        "status": "unread"
+      },
+      {
+        "title": "米国でAI活用産業の生産性向上…韓国ではAIの影響を受けやすい職種で若者の就業者16万人減　写真枚　国際ニュース：AFPBB News",
+        "url": "https://www.afpbb.com/articles/koreanews/3668880",
+        "status": "unread"
+      },
+      {
+        "title": "くりぼっちの印象は若い人ほどポジティブ。ソロ活として公認される時代に | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+        "url": "https://forbesjapan.com/articles/detail/109718",
+        "status": "unread"
+      },
+      {
+        "title": "AI広告、ミドルシニア層は10～30代より寛容　途中離脱は22.6%対39.7%　OASIZ調査 | Media Innovation / デジタルメディアのイノベーションを加速させる",
+        "url": "https://media-innovation.jp/article/2026/12/24/144288.html",
+        "status": "unread"
+      },
+      {
+        "title": "「会社の愛し方」は5タイプ、20代は「献身・会社優先型」が最多 - あなたはどれ？ | ビジネスマナー | 社内ハック | フレッシャーズ マイナビ 学生の窓口",
+        "url": "https://gakumado.mynavi.jp/freshers/articles/94278",
+        "status": "unread"
+      },
+      {
+        "title": "Roblox 日本企業参入相次ぐ理由 2026年12月25日",
+        "url": "https://news.yahoo.co.jp/ai-pickup/86026e2f-be16-4db2-9de1-eb41c229d722",
+        "status": "unread"
+      },
+      {
+        "title": "「広告が届かない10代」をどう振り向かせる？認知から購入まで動かした、メルカリのBeReal活用 (1/3)（MarkeZine）",
+        "url": "https://markezine.jp/article/detail/78173",
+        "status": "unread"
+      },
+      {
+        "title": "AI時代、優秀な若手は「採りたくても採れない」。MIXIの村瀨取締役が語る、高卒採用に動く危機感（Business Insider Japan）",
+        "url": "https://www.businessinsider.jp/article/2612-mixi-high-school-ai-hiring/",
+        "status": "unread"
+      },
+      {
+        "title": "博報堂 生活者発想技術研究所、慶應義塾大学と共同で「多様化する家族とソロ化に関する意識調査」を実施｜ニュースリリース｜博報堂 Hakuhodo Inc.（博報堂）",
+        "url": "https://www.hakuhodo.co.jp/news/newsrelease/267519/",
+        "status": "unread"
+      },
+      {
+        "title": "8カ国20人のリーダーは、なぜ芥川龍之介の『藪の中』を議論したのか。ミネルバ大学が手がける「講義のない」リーダー教育（Business Insider Japan）",
+        "url": "https://www.businessinsider.jp/article/2612-world-wise-executive-leadership/",
+        "status": "unread"
+      },
+      {
+        "title": "世界で最も若い自力で財を築いたAI億万長者たち（Business Insider Japan）",
+        "url": "https://www.businessinsider.jp/article/2612youngest-self-made-ai-billionaires-alexandr-wang-brendan-foody/",
+        "status": "unread"
+      },
+      {
+        "title": "推し活にひそむ「義務感」の正体。若者に広がる「履修型」推し活（電通報）",
+        "url": "https://dentsu-ho.com/articles/10035",
+        "status": "unread"
+      },
+      {
+        "title": "激昂するSNS、「生成AI」と「推し活」が招いた 「大炎上」 の記録―― ちいかわ、サンリオ、レベルファイブ、ピザーラ… 2026年の騒動を振り返る（AdverTimes.）",
+        "url": "https://www.advertimes.com/20261224/article569078/",
+        "status": "unread"
+      },
+      {
+        "title": "なぜ熱い？「コンパクトデジタルカメラ・古いiPhone界隈」の心理をSNSデータとCEPsで読み解く（MarkeZine）",
+        "url": "https://markezine.jp/article/detail/78322",
+        "status": "unread"
+      },
+      {
+        "title": "2026年のSNSトレンドを解剖！「ドパ消費」「オフライン回帰」など【65dB TOKYO調査】（MarkeZine）",
+        "url": "https://markezine.jp/news/detail/78410",
+        "status": "unread"
+      },
+      {
+        "title": "27年若者トレンド予測 注目は「熱泣」「タイムラグジュアリー」（日経クロストレンド）",
+        "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02014/",
+        "status": "unread"
+      },
+      {
+        "title": "SNS利用の10～20代、AI広告で「企業の印象下がる」54.6%　30～50代の1.5倍 | GameBusiness.jp",
+        "url": "https://www.gamebusiness.jp/article/2026/12/23/29288.html",
+        "status": "unread"
+      }
+    ],
+    "article_count": 62,
+    "essay": {
+      "title": "頼る相手としてのAIと、信頼しきれないAI──若手の「最初の一段」が細る年末",
+      "summary": "2026年12月第4週は、AIを感情の共有先として使う若者が増える一方、企業調べや広告ではAIを信頼しきれない姿勢も示された週だった。AIを理由にした人員削減や若者の就業者減の報道、効率化が若手を育たなくする指摘が重なり、新人の最初の一段をどこで経験させるかが年末の論点になった。ショート動画をやめられない大人から10代の利用制限まで、刺激と回復の話は世代をまたいだ。クリスマスの贈り物は現金やファンクラブ会費、実用性、推し活グッズなど堅実さと推しが並び、「くりぼっち」はソロ活として前向きに語られた。",
+      "period_definition": "AIを頼る度合いと信頼のずれが広がり、若手の最初の経験の場が細るなかで、年末の贈り物と過ごし方に堅実さと推しが並んだ週。",
+      "keywords": [
+        "AIに感情を共有",
+        "頼ると信頼のずれ",
+        "AI失業元年",
+        "最初の一段",
+        "成長環境の認識差",
+        "ドパとセロ・メンパ",
+        "10代の利用時間制限",
+        "くりぼっち",
+        "履修型推し活",
+        "2027年若者トレンド予測"
+      ],
+      "sections": [
+        {
+          "heading": "頼ることと信じることのずれ──AIは相談先になり、広告と企業情報では警戒される",
+          "body": "今週は、AIへの距離感が場面で分かれた。AIに感情を共有できる人は利用経験者の半数に上り、20代男性では親友を上回るという調査が出た。就活生はAIで企業を調べたい人が多い一方で信頼は5%未満、SNS利用の10〜20代はAI広告で企業の印象が下がると答えた割合が高い。Z世代がAIの低品質な生成物に強い嫌悪を示すという記事や、小中学生の5人に1人が「AIがあれば勉強は不要」と考える「AI格差」の記事もあった。頼る場面と、信頼して任せる場面は同じではなく、企業側のAI活用は後者の基準で見られている。"
+        },
+        {
+          "heading": "若手の「最初の一段」が細る──AI失業の予測と、育たなくなる効率化",
+          "body": "雇用の記事は、若手の入口の変化に集中した。米国ではAIを理由にした大規模な人員削減計画が報じられ、2027年を「AI失業元年」とする見方が出た。韓国ではAIの影響を受けやすい職種で若者の就業者が減ったとされる。国内では、効率化を進めるほど若手が育たなくなる指摘、新卒エンジニアが直面する最初の一段の壁、優秀な若手を採りたくても採れないというMIXIの危機感が並んだ。企業の7割が成長環境があると認識する一方で若者の実感は4割にとどまるという調査は、経験を積む場の設計に認識差があることを示す。"
+        },
+        {
+          "heading": "刺激と回復は世代をまたぐ──ドパおじから10代の利用制限、そしてメンパ",
+          "body": "刺激に引かれる自覚は、若者の話から大人の話へ広がった。ショート動画をやめられない大人は半数超で、「ドパおじ」「ドパおば」の抜け出し方のヒントは若者にあるとされた。日経クロストレンドは2026年の若者消費を、脱タイパ、ドパとセロ、そして「メンパ」で整理した。InstagramとFacebookは10代の利用を1日2時間に制限し、深夜のアクセスを禁じた。ショート動画で新しい音楽に出会う人は多いが、購入や参加にはつながりにくい。CDの販売増、たまごっち30周年、古いiPhoneやコンパクトデジカメの人気は、手触りのある対象への回帰として並ぶ。"
+        },
+        {
+          "heading": "年末のお金と過ごし方──現金とファンクラブ会費、実用性、そしてくりぼっち",
+          "body": "クリスマスの記事は、堅実さと推しが同時に出る点が特徴だった。サンタにお願いするのは「現金」「ファンクラブ会費」で、親の約半数は経済的に無理と答えた。α世代は親を冷静に説得し、Z世代の贈り物はブランド品より実用性や、ちょっといいものに傾き、欲しいもの1位は推し活グッズだった。Bloombergは、Z世代が過去の若者より裕福でも不満なのは、資産より経済的機会が重要だからだと伝えた。一方で、「くりぼっち」はソロ活として若い人ほど前向きに受け止められ、家族を頼りづらい若者の年末年始や孤立の問題も並んで報じられた。"
+        },
+        {
+          "heading": "推し活の義務感と炎上──2027年トレンド予測が示す「熱」と「時間」",
+          "body": "推し活は広がりと同時に負担の側面も語られた。電通報は、推し活にひそむ義務感を「履修型」推し活として整理した。アドタイは、生成AIと推し活が招いた2026年の炎上を振り返っている。言葉や価値観では、SNS構文の正体、大学生の「あたりまえパレット」、好きな広告1位のマクドナルドなど、世代の感覚を言語化する記事が続いた。日経クロストレンドの2027年若者トレンド予測では「熱泣」「タイムラグジュアリー」が注目された。広告が届かない10代にメルカリがBeRealを活用した事例のように、場と関係に合わせた接点づくりが引き続き問われている。"
+        }
+      ]
+    },
+    "warnings": []
+  },
+  {
+    "type": "weekly",
     "id": "2026-12-14_2026-12-18",
     "title": "2026年第51週（12/14-12/18）Z世代・若年層 週次考察",
     "period": {
